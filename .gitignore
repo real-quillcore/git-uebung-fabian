@@ -1,0 +1,5 @@
+.env
+*.key
+Thumbs.db
+.idea/
+.vscode/

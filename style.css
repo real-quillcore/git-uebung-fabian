@@ -6,3 +6,7 @@ body {
   color: #233245;
   background: #f7f9fc;
 }
+
+html {
+  overflow-wrap: anywhere;
+}
